@@ -20,3 +20,11 @@ For this repository run `python3 scripts/check_community.py`; for product code u
 the target repository's documented checks. Report commands actually run and remaining
 gaps. Documentation uses CC BY 4.0 and verification tooling AGPL-3.0-only here.
 The platform core uses AGPL-3.0-only and independent SDKs/clients use Apache-2.0.
+
+Community checks run only on pull requests and cancel superseded runs for the same
+PR. The existing Community content checks name and human-authorship policy remain
+stable. Python 3.15.3 is the CI baseline; Actions use reviewed stable release tags
+(actions/checkout v7.0.1 and actions/setup-python v7.1.0). Verify official releases
+before updates; tags are mutable upstream. No push build, package installation,
+Pages workflow or deployment is configured here. The runner is explicitly
+`ubuntu-26.04`, listed in [supported runner images](https://github.com/actions/runner-images).

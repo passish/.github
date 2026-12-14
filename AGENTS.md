@@ -14,3 +14,9 @@
   authorization. This repository provides community defaults, not product code.
 - Documentation uses CC BY 4.0; verification tooling uses AGPL-3.0-only.
 - Keep AGENTS.md and CLAUDE.md byte-for-byte identical.
+
+- Use reviewed stable releases throughout the existing stack; pin tool versions,
+  use explicit release tags for Actions and images, and commit dependency locks.
+  Check official registries before upgrades; exclude prereleases and document
+  compatibility exceptions. Keep checks PR-only, cancel superseded runs and
+  preserve check names; Pages publication remains manual where configured.
